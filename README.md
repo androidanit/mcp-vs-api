@@ -1,6 +1,6 @@
 # MCP vs API — a runnable comparison
 
-> Companion to my LinkedIn post on MCP vs API: **[add link]**
+> Companion to my LinkedIn post on MCP vs API: **https://www.linkedin.com/posts/activity-7478506787869097984-2_Y7**
 
 Three small scripts that reach the same function — a company-policy lookup — three ways:
 
